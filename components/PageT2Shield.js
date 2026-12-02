@@ -409,12 +409,12 @@ Vue.component('page-T2Shield', {
         let LargeCapBatteryI = (Tritanium * 411660 + Pyerite * 156060 + Mexallon * 117630 + Zydrine * 360 + 590600) / 100;  // где 590600 - стоимость постройки 100шт
         materialsprice = 0;
         materials = [
-          {name: "Morphite", price: Morphite, count: 6}, 
-          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 12}, 
-          {name: "Superconductors", price: Superconductors, count: 6},
-          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 6}, 
-          {name: "Large Cap Battery I", price: LargeCapBatteryI, count: 1}, 
-          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 1}
+          {name: "Morphite", price: Morphite, count: 58}, 
+          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 116}, 
+          {name: "Superconductors", price: Superconductors, count: 58},
+          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 58}, 
+          {name: "Large Cap Battery I", price: LargeCapBatteryI, count: 10}, 
+          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 10}
         ];
         for (var i=0; i<materials.length; i++) {
           materialsprice = materialsprice + (materials[i].price * materials[i].count);
@@ -445,12 +445,12 @@ Vue.component('page-T2Shield', {
 
         materialsprice = 0;
         materials = [
-          {name: "Morphite", price: Morphite, count: 5}, 
-          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 6}, 
-          {name: "Superconductors", price: Superconductors, count: 5},
-          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 5}, 
-          {name: "Medium Cap Battery I", price: MediumCapBatteryI, count: 1}, 
-          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 1}
+          {name: "Morphite", price: Morphite, count: 48}, 
+          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 58}, 
+          {name: "Superconductors", price: Superconductors, count: 48},
+          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 48}, 
+          {name: "Medium Cap Battery I", price: MediumCapBatteryI, count: 10}, 
+          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 10}
         ];
         for (var i=0; i<materials.length; i++) {
           materialsprice = materialsprice + (materials[i].price * materials[i].count);
@@ -481,12 +481,12 @@ Vue.component('page-T2Shield', {
 
         materialsprice = 0;
         materials = [
-          {name: "Morphite", price: Morphite, count: 5}, 
-          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 6}, 
-          {name: "Superconductors", price: Superconductors, count: 5},
-          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 5}, 
-          {name: "Small Cap Battery I", price: SmallCapBatteryI, count: 1}, 
-          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 1}
+          {name: "Morphite", price: Morphite, count: 30}, 
+          {name: "Tesseract Capacitor Unit", price: TesseractCapacitorUnit, count: 30}, 
+          {name: "Superconductors", price: Superconductors, count: 30},
+          {name: "Nanoelectrical Microprocessor", price: NanoelectricalMicroprocessor, count: 30}, 
+          {name: "Small Cap Battery I", price: SmallCapBatteryI, count: 10}, 
+          {name: "R.A.M.- Energy Tech", price: RAMSEnergyTech, count: 10}
         ];
         for (var i=0; i<materials.length; i++) {
           materialsprice = materialsprice + (materials[i].price * materials[i].count);
